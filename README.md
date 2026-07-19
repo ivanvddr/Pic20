@@ -184,10 +184,10 @@ https://github.com/earlephilhower/arduino-littlefs-upload (github.com in Bing)<b
 2. **Navigation**: Use the joysticks to move between options:<br/>
     **BASIC**: Launches the standard BASIC interpreter.<br/>
     **GAME UNEXP**:   Opens the file browser to load a .prg from SD that not require expansions.<br/>
-    **GAME 8K**:      Opens the file browser to load a .prg from SD that require 8kb expansions.<br/>
-    **GAME 16K**:     Opens the file browser to load a .prg from SD that require 16kb expansions.<br/>
-    **GAME 24K**:     Opens the file browser to load a .prg from SD that require 24kb expansions.<br/>
-    **GAME 32K**:     Opens the file browser to load a .prg from SD that require 32kb expansions.<br/>
+    **GAME 8K**:      Opens the file browser to load a .prg from SD that require 8kb expansion.<br/>
+    **GAME 16K**:     Opens the file browser to load a .prg from SD that require 16kb expansion.<br/>
+    **GAME 24K**:     Opens the file browser to load a .prg from SD that require 24kb expansion.<br/>
+    **GAME 32K**:     Opens the file browser to load a .prg from SD that require 32kb expansion.<br/>
 3. **Game Browser**: Scroll through the game list with the joystick; press Fire to load the selected .prg.<br/>
 
 # ⚡ Performance & Overclock
