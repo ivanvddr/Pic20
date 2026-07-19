@@ -644,9 +644,7 @@ int cpu::execCPU(int tickcount) {
         // Sul VIC-20 reale l'uscita IRQ di VIA1 e' collegata alla linea
         // NMI della CPU (tasto RESTORE via VIA1/CA1, funziona anche con
         // interrupt mascherati), mentre VIA2 genera il regolare IRQ
-        // mascherabile (jiffy clock ~60Hz via Timer1, tastiera). Prima
-        // qui era invertito (NMI da VIA2): corretto confrontando con
-        // un'implementazione di riferimento indipendente (FabGL).
+        // mascherabile (jiffy clock ~60Hz via Timer1, tastiera). 
         if (_via1 && _via1->hasNMI()) {
             nmi();
             _via1->clearNMI();
