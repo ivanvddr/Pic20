@@ -173,7 +173,7 @@ Images must be 200x150px jpg no progressive format.<br/>
 Instead of using a physical SD card, you can store the entire Pi64 folder directly inside the Pico’s onboard flash memory.<br/>
 To do this, use the LittleFS Upload Tool for Arduino IDE, which uploads the contents of your local /data folder into the Pico’s flash filesystem.<br/>
 Official documentation:<br/>
-Arduino-Pico LittleFS guide:<br/>  
+Arduino-Pico LittleFS guide:<br/>
 https://arduino-pico.readthedocs.io/en/latest/filesystems.html (arduino-pico.readthedocs.io in Bing)<br/>
 LittleFS Upload Tool (arduino-littlefs-upload):<br/> 
 https://github.com/earlephilhower/arduino-littlefs-upload (github.com in Bing)<br/>
