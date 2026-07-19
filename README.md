@@ -115,7 +115,7 @@ Directional board buttons are also mapped to REBOOT.
     PS/2 keyboard must support 3.3V, otherwise use voltage dividers.<br/>
     Audio amplifier requires dedicated 5V to avoid noise.<br/>
 
-- Audio:<br/>  
+- Audio:<br/>
     Filter cutoff ≈ 4.8kHz (low, but reduces ticks/noise).<br/>
 
 - TFT_eSPI Configuration:<br/> 
