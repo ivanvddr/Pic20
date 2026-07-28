@@ -142,9 +142,6 @@ The emulator looks for files inside the /Pi64 directory. It can work with games 
 Organize your SD card like this:<br/>
 
         Pic20/
-        ├─ audio/
-        │   ├─ commando.sid
-        │   └─ noImage.jpg
         ├─ games/
         │   ├─ 0k/
         │       ├─ game1.prg
