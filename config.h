@@ -44,7 +44,7 @@
 #define I2S_BCLK 26
 #define I2S_DOUT 28
 // AUDIO_PWM -> PAM8403: GPIO del segnale PWM verso il filtro RC (vedi README del vecchio Pic20: 1.5k + 22nF + 10uF)
-#define AUDIO_PWM_PIN 15      // attenzione: GP15 e' anche LRCLK dell'I2S, quindi usare uno solo dei due
+#define AUDIO_PWM_PIN 8
 
 // ---- Emulazione
 #define VIC_PAL      1        // 1 = PAL (50Hz, 1.108MHz)  0 = NTSC (60Hz, 1.022MHz)
